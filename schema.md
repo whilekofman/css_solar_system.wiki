@@ -27,9 +27,10 @@
 | `planetary_year`      |  float    | not null                       |
 | `rotation_period`     |  float    | not null                       |
 | `mean_orbital_velocity` | float  | not null                        |
-| `rocky`               |  boolean  | not null                       |
+| `solid`               |  boolean  | not null                       |
 | `facts`               |  text[]   | not null                       |
 | `star_id`      |  integer  | not null, indexed, foreign key |
+| `temperature`     |  integer  | not null                  |
 
 - `has_many moons`
 - `belongs_to stars`
@@ -50,6 +51,7 @@
 | `orbital_period`      |  float    | not null                       |
 | `rotation_period`     |  float    | not null                       |
 | `mean_orbital_velocity` | float  | not null                        |
+| `temperature`     |  integer  | not null                  |
 | `planet_id`      |  integer  | not null, indexed, foreign key |
 
 - `belongs_to planets`
